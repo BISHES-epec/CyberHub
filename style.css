@@ -1,0 +1,62 @@
+body{
+margin:0;
+font-family:monospace;
+background:black;
+color:#00ff9c;
+overflow-x:hidden;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+z-index:-1;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+border-bottom:1px solid #00ff9c;
+background:rgba(0,0,0,0.6);
+}
+
+a{
+color:#00ff9c;
+text-decoration:none;
+margin-left:20px;
+}
+
+.container{
+padding:40px;
+text-align:center;
+}
+
+.card{
+border:1px solid #00ff9c;
+padding:20px;
+margin:20px;
+display:inline-block;
+width:250px;
+}
+
+input, textarea{
+background:black;
+color:#00ff9c;
+border:1px solid #00ff9c;
+padding:10px;
+margin:10px;
+width:250px;
+}
+
+button{
+background:black;
+color:#00ff9c;
+border:1px solid #00ff9c;
+padding:10px;
+cursor:pointer;
+}
+
+button:hover{
+box-shadow:0 0 10px #00ff9c;
+}
